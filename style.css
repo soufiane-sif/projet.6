@@ -1,0 +1,102 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: flex-start;
+    gap: 60px;
+    height: 100px;
+    border-bottom: 2px solid rgba(241, 243, 239, 0.986);
+    margin: auto;
+    width: 85%;
+   
+    
+}
+a{
+    color: white;
+    text-decoration-line: none;
+}
+nav{
+    display: flex;
+    gap: 20px;
+   
+    align-items: center;
+}
+h1{
+    color: white;
+    display: flex;
+    align-items: center;
+}
+body{
+    background: url(./podium-rond-lumiere-rouge-et-fond-noir-pour-maquette.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.button{
+
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    border: none;
+    gap: 20px;
+}
+.login{
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 19px;
+    border: 2px solid white;
+}
+
+.SIGN-UP{
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 19px;
+    border: 2px solid white;
+}
+.part-1{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    height: 700px;
+    
+}
+p{
+    width: 1000px;
+}
+.bt{
+    display: flex;
+    gap: 20px;
+    
+}
+.Download{
+    padding: 15px;
+    border-radius: 50px;
+    background-color: rgb(236, 87, 162);
+    color: white;
+    border: 2px solid rgb(224, 17, 155);
+
+    
+}
+.Learn-More{
+    padding: 15px;
+    border-radius: 50px;
+    border: none;
+    color: white;
+    background-color: rgb(236, 87, 162);
+    border: 2px solid rgb(224, 17, 155);
+
+}
